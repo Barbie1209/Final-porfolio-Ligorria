@@ -1,0 +1,314 @@
+:root{
+  --dark:#1f1f1f;
+  --light:#f3f3f5;
+  --text:#222;
+  --radius:18px;
+  font-family:'Inter',system-ui;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--light);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* ===== NAV ===== */
+.nav{
+  position:sticky;
+  top:0;
+  background:var(--dark);
+  padding:14px 20px;
+  display:flex;
+  justify-content:center;
+  gap:22px;
+  z-index:100;
+}
+
+.nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.nav a:hover{
+  text-decoration:underline;
+}
+
+/* ===== SECCIONES ===== */
+.section{
+  margin-bottom:40px;
+  border-radius:var(--radius);
+}
+
+/* SOBRE MI */
+.about{
+  background:var(--dark);
+  color:#fff;
+}
+
+.about-content{
+  display:grid;
+  grid-template-columns:180px 1fr;
+  gap:30px;
+  align-items:center;
+}
+
+.profile-img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.subtitle{
+  font-weight:600;
+  opacity:0.8;
+  margin-bottom:10px;
+}
+
+/* CONTENEDOR */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+/* SISTEMAS */
+.sistemas{
+  background:linear-gradient(135deg,#d8f1ff,#b6e6ff);
+}
+
+/* PELUQUERÍA */
+.peluqueria{
+  background:linear-gradient(135deg,#ffd6e7,#ffb6d5);
+}
+
+/* GASTRONOMÍA */
+.gastronomia{
+  background:linear-gradient(135deg,#fff1c1,#f5d98b);
+}
+
+/* LISTAS */
+.list{
+  margin-top:15px;
+  padding-left:20px;
+}
+
+.list li{
+  margin-bottom:8px;
+}
+
+/* GALERÍA */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:15px;
+  margin:20px 0;
+}
+
+.gallery img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:14px;
+}
+
+/* BOTONES */
+.btn{
+  display:inline-block;
+  padding:12px 22px;
+  border-radius:30px;
+  font-weight:700;
+  text-decoration:none;
+  color:#222;
+}
+
+.btn.rosa{
+  background:#ff7fb0;
+}
+
+.btn.amarillo{
+  background:#f0c94a;
+}
+
+/* FOOTER */
+.footer{
+  background:var(--dark);
+  color:#fff;
+  text-align:center;
+  padding:30px 20px;
+}
+
+.footer a{
+  color:#9ddcff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* RESPONSIVE */
+@media(max-width:750px){
+  .about-content{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+
+  .profile-img{
+    margin:auto;
+  }
+
+  .nav{
+    flex-wrap:wrap;
+    gap:14px;
+  }
+}
+/* ===== DIVISOR ===== */
+.divider{
+  border:none;
+  height:2px;
+  background:linear-gradient(to right, transparent, #6ecbff, transparent);
+  margin:40px 0;
+}
+
+/* ===== SUBSECCIONES ===== */
+.subsection h3{
+  margin-bottom:15px;
+}
+
+/* ===== CURSOS ===== */
+.courses{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+}
+
+.course-card{
+  background:rgba(255,255,255,0.6);
+  padding:15px;
+  border-radius:16px;
+  text-align:center;
+}
+
+.course-card img{
+  width:100%;
+  height:120px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+.course-card p{
+  font-weight:600;
+}
+
+/* ===== BOTÓN AZUL ===== */
+.btn.azul{
+  background:#4fc3ff;
+  color:#00263a;
+}
+/* ===== INSTAGRAM LINK ===== */
+.instagram-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 22px;
+  border-radius:30px;
+  font-weight:700;
+  text-decoration:none;
+  color:#fff;
+  background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.instagram-link:hover{
+  opacity:0.9;
+}
+
+.instagram-icon{
+  width:22px;
+  height:22px;
+  fill:#fff;
+  margin-top: 15px;
+}
+/* ===== IMAGEN CENTRAL SISTEMAS ===== */
+.sistemas-image{
+  display:flex;
+  justify-content:center;
+  margin:40px 0;
+}
+
+.sistemas-image img{
+  max-width:600px;
+  width:100%;
+  border-radius:20px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.25);
+}
+/* ===== DESCARGA CV ===== */
+.cv-download{
+  display:flex;
+  justify-content:center;
+}
+
+.btn-cv{
+  display:inline-block;
+  padding:12px 24px;
+  background:#1f1f1f;
+  color:#ffffff;
+  text-decoration:none;
+  font-weight:700;
+  border-radius:30px;
+  transition: background 0.3s, transform 0.2s;
+  
+}
+
+.btn-cv:hover{
+  background:#333;
+  transform:translateY(-2px);
+}
+/* ===== CURSOS PELUQUERÍA ===== */
+.peluqueria-courses{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.peluqueria-course{
+  position:relative;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.peluqueria-course img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.peluqueria-course::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.35);
+}
+
+.overlay-text{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:1.2rem;
+  font-weight:700;
+  text-align:center;
+  z-index:2;
+}
